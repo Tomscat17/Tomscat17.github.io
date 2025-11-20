@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fintrack SaaS | Portafolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-dark bg-transparent py-3">
+        <div class="container">
+            <a href="../index.html" class="btn btn-outline-light btn-sm rounded-pill px-3">
+                <i class="fas fa-arrow-left me-2"></i> Volver al Portafolio
+            </a>
+        </div>
+    </nav>
+
+    <div class="container mt-5 mb-5">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <span class="badge bg-success text-white mb-3"><i class="fas fa-server me-1"></i> SaaS / Ready for Production</span>
+                <h1 class="display-4 fw-bold mb-3">Fintrack: Finanzas Inteligentes</h1>
+                <p class="lead text-muted">Plataforma SaaS multi-usuario diseñada para reemplazar las hojas de cálculo. Ofrece control presupuestario en tiempo real, análisis de tendencias y seguridad de grado industrial.</p>
+                
+                <div class="d-flex gap-3 mt-4">
+                    <button class="btn btn-primary px-4 py-2 disabled" style="cursor: default;">
+                        <i class="fas fa-star me-2"></i> Versión 1.0 (Release Candidate)
+                    </button>
+                    <a href="#" class="btn btn-outline-light px-4 py-2">
+                        <i class="fas fa-video me-2"></i> Ver Video Demo
+                    </a>
+                </div>
+                <p class="small text-muted mt-2 fst-italic">* Código fuente privado (Modelo de negocio propietario).</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mb-5">
+        <div class="project-card p-2">
+            <div class="bg-dark rounded-3 d-flex align-items-center justify-content-center overflow-hidden" style="min-height: 400px;">
+                 <img src="../assets/screenshots/dashboard_gestor.jpg" class="img-fluid" alt="Dashboard Financiero Fintrack">
+            </div>
+        </div>
+    </div>
+
+    <div class="container py-5">
+        <div class="row">
+            <div class="col-md-4 mb-5">
+                <div class="project-card p-4 h-100">
+                    <h5 class="fw-bold mb-4 text-white">Arquitectura "The Brain"</h5>
+                    
+                    <div class="mb-4">
+                        <h6 class="text-muted small text-uppercase fw-bold">Core & Backend</h6>
+                        <div class="d-flex flex-wrap gap-2 mt-2">
+                            <span class="badge">Python 3.11</span>
+                            <span class="badge">Flask Framework</span>
+                            <span class="badge">Gunicorn (WSGI)</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h6 class="text-muted small text-uppercase fw-bold">Data & Security</h6>
+                        <div class="d-flex flex-wrap gap-2 mt-2">
+                            <span class="badge">PostgreSQL</span>
+                            <span class="badge">Flask-Bcrypt</span>
+                            <span class="badge">Flask-Login</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <h6 class="text-muted small text-uppercase fw-bold">Frontend & UX</h6>
+                        <div class="d-flex flex-wrap gap-2 mt-2">
+                            <span class="badge">Tailwind CSS</span>
+                            <span class="badge">Chart.js</span>
+                            <span class="badge">Jinja2</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                <div class="ps-lg-4">
+                    <h3 class="fw-bold mb-3 text-white">Resumen Ejecutivo</h3>
+                    <p class="text-muted mb-5">
+                        Fintrack nace para solucionar el caos de las finanzas personales manuales. Es una aplicación web <strong>SaaS (Software as a Service)</strong> agnóstica del dispositivo, que permite a múltiples usuarios gestionar sus economías de manera totalmente aislada y segura.
+                    </p>
+
+                    <h3 class="fw-bold mb-4 text-white">Módulos Estratégicos</h3>
+
+                    <div class="mb-5">
+                        <h5 class="text-info fw-bold"><i class="fas fa-chart-line me-2"></i>Inteligencia Financiera (Dashboard)</h5>
+                        <p class="text-muted">
+                            El sistema no solo registra, analiza. El panel de control ofrece:
+                        </p>
+                        <ul class="text-muted small">
+                            <li><strong>KPIs Dinámicos:</strong> Balance histórico (Patrimonio) vs. Flujo mensual.</li>
+                            <li><strong>Sistema de Alertas:</strong> Barras de progreso que cambian de color (Azul > Amarillo > Rojo) cuando el usuario se acerca a su "Techo de Gasto" definido.</li>
+                            <li><strong>Filtros Temporales:</strong> Recálculo instantáneo de todos los datos al cambiar de mes/año.</li>
+                        </ul>
+                    </div>
+
+                    <div class="mb-5">
+                        <h5 class="text-info fw-bold"><i class="fas fa-chart-pie me-2"></i>Analítica y Reportes</h5>
+                        <p class="text-muted">
+                            Integración con <strong>Chart.js</strong> para visualización de datos compleja. Permite identificar estacionalidad en los gastos (Flujo Anual) y desglose porcentual por categorías (Gráfico de Torta).
+                        </p>
+                        <div class="project-card p-1 mt-3 border border-secondary" style="max-width: 650px;">
+                             <img src="../assets/screenshots/reportes.jpg" class="img-fluid rounded" alt="Centro de Reportes">
+                        </div>
+                    </div>
+
+                    <div class="p-4 border border-secondary rounded bg-dark">
+                        <div class="d-flex align-items-start">
+                            <div class="me-3 text-success"><i class="fas fa-shield-alt fa-2x"></i></div>
+                            <div>
+                                <h5 class="text-white fw-bold mb-2">Seguridad y Escalabilidad</h5>
+                                <p class="text-muted small mb-3">
+                                    A diferencia de prototipos académicos, Fintrack utiliza una arquitectura lista para producción desplegada en <strong>Render Cloud</strong>.
+                                </p>
+                                <ul class="text-muted small mb-0">
+                                    <li class="mb-1"><strong>Base de Datos:</strong> Migración de SQLite local a <strong>PostgreSQL</strong> en la nube para concurrencia real.</li>
+                                    <li class="mb-1"><strong>Privacidad:</strong> Aislamiento estricto de datos por <code>user_id</code>.</li>
+                                    <li><strong>Encriptación:</strong> Las contraseñas se protegen con hash irreversible (Bcrypt), garantizando la seguridad incluso ante compromisos de la BD.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

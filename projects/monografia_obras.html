@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monografía de Obras | Portafolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-dark bg-transparent py-3">
+        <div class="container">
+            <a href="../index.html" class="btn btn-outline-light btn-sm rounded-pill px-3">
+                <i class="fas fa-arrow-left me-2"></i> Volver al Portafolio
+            </a>
+        </div>
+    </nav>
+
+    <div class="container mt-5 mb-5">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <span class="badge mb-3">Freelance / Automatización</span>
+                <h1 class="display-4 fw-bold mb-3">Automatización de Monografías de Obra</h1>
+                <p class="lead text-muted">Aplicación web para optimizar el reporte de obras transversales, automatizando la inserción de datos e imágenes en reportes técnicos excel.</p>
+                
+                <div class="d-flex gap-3 mt-4">
+                    <a href="https://tomscat17.github.io/monografia-web/" target="_blank" class="btn btn-primary px-4 py-2">
+                        <i class="fas fa-play me-2"></i> Ver Demo en Vivo
+                    </a>
+                    <a href="https://github.com/Tomscat17/monografia-web" target="_blank" class="btn btn-outline-light px-4 py-2">
+                        <i class="fab fa-github me-2"></i> Ver Código
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mb-5">
+        <div class="project-card p-2">
+            <div class="bg-dark rounded-3 d-flex align-items-center justify-content-center overflow-hidden" style="min-height: 400px;">
+                 <img src="../assets/screenshots/interfaz_monografia.jpg" class="img-fluid" alt="Interfaz de la aplicación">
+            </div>
+        </div>
+    </div>
+
+    <div class="container py-5">
+        <div class="row">
+            <div class="col-md-4 mb-5">
+                <div class="project-card p-4 h-100">
+                    <h5 class="fw-bold mb-4 text-white">Ficha Técnica</h5>
+                    
+                    <div class="mb-4">
+                        <h6 class="text-muted small text-uppercase fw-bold">Rol</h6>
+                        <p class="text-white">Desarrollador Freelance</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h6 class="text-muted small text-uppercase fw-bold">Stack Técnico</h6>
+                        <div class="d-flex flex-wrap gap-2 mt-2">
+                            <span class="badge">JavaScript (ES6)</span>
+                            <span class="badge">ExcelJS</span>
+                            <span class="badge">HTML5 / CSS3</span>
+                            <span class="badge">Bootstrap</span>
+                            <span class="badge">File API</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <h6 class="text-muted small text-uppercase fw-bold">Impacto</h6>
+                        <p class="text-success"><i class="fas fa-arrow-down me-1"></i> 80% Reducción tiempo de reporte</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                <div class="ps-lg-4">
+                    <h3 class="fw-bold mb-3 text-white">El Problema</h3>
+                    <p class="text-muted mb-5">
+                        En las obras de construcción, los supervisores debían documentar obras transversales (bocas de entrada/salida). El proceso era manual y tedioso: tomar fotos con el celular, transferirlas al PC, abrir una plantilla compleja de Excel, e intentar ajustar manualmente las imágenes dentro de las celdas correctas sin romper el formato. Esto generaba errores de formato y pérdida de horas.
+                    </p>
+
+                    <h3 class="fw-bold mb-3 text-white">La Solución</h3>
+                    <p class="text-muted mb-4">
+                        Desarrollé una aplicación web que funciona como interfaz de captura. Los trabajadores ingresan los datos y seleccionan las fotos directamente desde la obra.
+                    </p>
+                    <p class="text-muted mb-4">
+                        La innovación clave fue la <strong>Generación Basada en Plantillas</strong>. En lugar de crear el Excel desde cero mediante código (lo cual es propenso a errores visuales), la aplicación:
+                    </p>
+                    <ol class="text-muted mb-4">
+                        <li class="mb-2">Carga en memoria un archivo <code>plantilla.xlsx</code> pre-diseñado con todos los estilos corporativos complejos.</li>
+                        <li class="mb-2">Inyecta los datos y las imágenes en coordenadas específicas (Celdas).</li>
+                        <li class="mb-2">Genera y descarga el archivo final listo para enviar.</li>
+                    </ol>
+
+                    <div class="p-3 border border-secondary rounded bg-dark mt-4">
+                        <h6 class="text-white fw-bold"><i class="fas fa-code me-2 text-info"></i>Desafío Técnico: Imágenes en Excel</h6>
+                        <p class="small text-muted mb-0">
+                            Uno de los mayores retos fue manipular el binario del archivo Excel desde el navegador para insertar imágenes como objetos flotantes anclados a celdas, asegurando que no se deformaran al abrirse en diferentes versiones de Office.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mb-5">
+        <hr class="border-secondary my-5 opacity-25"> <div class="row">
+            <div class="col-12">
+                <h3 class="fw-bold mb-4 text-white">Resultado Final</h3>
+                <p class="text-muted mb-4">
+                    Al finalizar la carga de datos en la web, este es el archivo Excel exacto que se descarga automáticamente en el equipo del usuario. Se respetan los estilos, bordes y la posición de las imágenes.
+                </p>
+            </div>
+
+            <div class="col-12">
+                <div class="project-card p-2">
+                    <div class="d-flex align-items-center px-3 py-2 border-bottom border-secondary bg-dark rounded-top" style="opacity: 0.8;">
+                        <div class="d-flex gap-2 me-3">
+                            <div class="rounded-circle bg-danger" style="width:10px; height:10px;"></div>
+                            <div class="rounded-circle bg-warning" style="width:10px; height:10px;"></div>
+                            <div class="rounded-circle bg-success" style="width:10px; height:10px;"></div>
+                        </div>
+                        <small class="text-muted font-monospace">reporte_generado_v1.xlsx - Excel</small>
+                    </div>
+
+                    <img src="../assets/screenshots/Excel_generado.jpg" class="img-fluid w-100 rounded-bottom" alt="Captura de la Plantilla Excel Generada">
+                </div>
+                <div class="text-center mt-3">
+                    <small class="text-muted fst-italic">
+                        <i class="fas fa-info-circle me-1"></i> 
+                        Las imágenes se insertan usando coordenadas de celdas específicas mediante ExcelJS.
+                    </small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

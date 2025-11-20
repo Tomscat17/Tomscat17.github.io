@@ -1,0 +1,135 @@
+/* --- VARIABLES Y CONFIGURACIÓN --- */
+:root {
+    --bg-main: #0f172a;       /* Fondo principal (Azul oscuro profundo) */
+    --bg-card: #1e293b;       /* Fondo de tarjetas */
+    --accent-color: #38bdf8;  /* Cyan Neón para destacar */
+    --text-main: #f8fafc;     /* Blanco hueso */
+    --text-muted: #94a3b8;    /* Gris claro para textos secundarios */
+    --gradient: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%); /* Gradiente Cyan-Violeta */
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+    background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 60%);
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efecto de luz de fondo sutil */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: -10%;
+    right: -10%;
+    width: 400px;
+    height: 400px;
+    background: var(--accent-color);
+    filter: blur(150px);
+    opacity: 0.15;
+    border-radius: 50%;
+    z-index: 0;
+}
+
+h1 {
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+/* --- TARJETAS DE PROYECTOS (GLASSMORPHISM) --- */
+.project-card {
+    background-color: var(--bg-card); /* Fallback */
+    background: rgba(30, 41, 59, 0.7); /* Semitransparente */
+    backdrop-filter: blur(10px);       /* Efecto vidrio */
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent-color);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.4), 0 0 15px rgba(56, 189, 248, 0.2);
+}
+
+.card-title {
+    color: var(--text-main);
+}
+
+.card-text {
+    color: var(--text-muted);
+}
+
+.card-img-placeholder {
+    height: 200px;
+    background-color: #172033;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--text-muted);
+}
+
+/* --- BADGES Y BOTONES --- */
+.badge {
+    background-color: rgba(56, 189, 248, 0.1) !important; /* Fondo sutil */
+    color: var(--accent-color) !important; /* Texto neón */
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    font-weight: 600;
+    padding: 0.5em 0.8em;
+}
+
+/* Botón Principal con Gradiente */
+.btn-primary {
+    background: var(--gradient);
+    border: none;
+    color: white;
+    font-weight: 600;
+    box-shadow: 0 4px 14px 0 rgba(56, 189, 248, 0.39);
+    transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+    color: white;
+    background: linear-gradient(135deg, #0ea5e9 0%, #6366f1 100%);
+}
+
+.btn-outline-light {
+    border-color: rgba(255,255,255,0.2);
+    color: var(--text-muted);
+}
+
+.btn-outline-light:hover {
+    background-color: rgba(255,255,255,0.05);
+    border-color: var(--text-main);
+    color: var(--text-main);
+}
+
+/* --- CONTACTO / FOOTER --- */
+.footer-section {
+    background-color: #0b1120; /* Aún más oscuro */
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.social-icon {
+    color: var(--text-muted);
+    transition: all 0.3s;
+}
+
+.social-icon:hover {
+    color: var(--accent-color);
+    transform: translateY(-3px);
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.6);
+}
+
+/* Ajustes de Bootstrap Dark Override */
+.text-muted {
+    color: var(--text-muted) !important;
+}
